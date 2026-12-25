@@ -41,7 +41,7 @@ def keep_alive():
 # --- End Flask Keep Alive ---
 
 # --- Configuration ---
-TOKEN = '8667323435:AAH-vcKjaRuwhb3BWEI4DrrKbPWutjKe9Do'
+TOKEN = '8949993866:AAFlQhHZ_qI38y0_VY_zCXVwYp8MYNELBfA'
 OWNER_ID = 8216845222
 ADMIN_ID = 8216845222
 YOUR_USERNAME = '@Nahideveloper2'
